@@ -2,7 +2,7 @@
 title:    "Patient-level simulation and model comparison for robust incremental cost estimation"
 subtitle: "Online Resource 4: Data Postprocessing"
 author:   "Charité - Universitätsmedizin Berlin\n\nInstitute of Public Health\n\nHans-Aloys Wischmann, Toivo Glatz"
-date:     "** **\n\nEdited: 2026-11-21, Executed: `r Sys.Date()`"
+date:     "** **\n\nEdited: 2026-12-10, Executed: `r Sys.Date()`"
 output:   word_document
 ---
 
