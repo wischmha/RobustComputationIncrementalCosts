@@ -2,7 +2,7 @@
 title:    "Patient-level simulation and model comparison for robust incremental cost estimation"
 subtitle: "Online Resource 5: Placebo study using MEPS data"
 author:   "Charité - Universitätsmedizin Berlin\n\nInstitute of Public Health\n\nPaula Filser, Hans-Aloys Wischmann, Toivo Glatz"
-date:     "** **\n\nEdited: 2026-11-25, Executed: `r Sys.Date()`"
+date:     "** **\n\nEdited: 2026-12-10, Executed: `r Sys.Date()`"
 output:   word_document
 ---
 
@@ -36,11 +36,12 @@ This R markdown script demonstrates the practical use of our proposed helper fun
   library(foreach)
   library(doParallel)
   library(RhpcBLASctl)
+  library(benchmarkme)
   library(marginaleffects)
 
   # set chunk defaults, prepare to analyze simulations in parallel (no random numbers)
   knitr::opts_chunk$set(echo = FALSE, fig.width = 6.0, dpi = 600, comment = NA)
-  registerDoParallel(min(4, get_num_cores())); blas_set_num_threads(min(4, get_num_cores()))
+  registerDoParallel(min(get_num_cores(), floor(get_ram() / (2048 * 1024 * 1024)))); blas_set_num_threads(4)
 
   # utility function to plot in high resolution to *.png and *.pdf file and inline
   plot_pdf_png <- function(file_name, aspect_ratio, plot_object, plot_width = 6.0, plot_res = 600) {
