@@ -1,7 +1,7 @@
-Minimum requirements:  
-- Multicore CPU, threaded parallel BLAS/LAPACK (e.g. openblas-pthread on Ubuntu 26.04.1 LTS)
-- 32GB main memory, 128GB swap (SSD)
+Minimum requirements:
+- Multicore CPU, 32GB main memory, 128GB swap (SSD)
+- Threaded parallel BLAS/LAPACK (on Ubuntu, e.g., openblas-pthread)
 
-Conservative settings for GC within R (4.6.x):  
-- ~/.Renviron  
-- R_GC_MEM_GROW=0  
+Settings for gc() in R 4.6: (on Ubuntu, copy the .Renviron file to your home directory ~) 
+- ~/.Renviron
+- R_GC_MEM_GROW=0
